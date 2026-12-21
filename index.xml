@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Home on Welcome</title>
-		<link>https://ultralogan08-jpg.github.io/LFH.github.io/</link>
+		<link>https://lfujun.github.io/LFH/</link>
 		<description>Recent content in Home on Welcome</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sun, 20 Dec 2026 12:49:33 -0600</lastBuildDate>
 		
-			<atom:link href="https://ultralogan08-jpg.github.io/LFH.github.io/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://lfujun.github.io/LFH/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>I Guess This Is Hello World . . .</title>
-				<link>https://ultralogan08-jpg.github.io/LFH.github.io/posts/first-post/</link>
+				<link>https://lfujun.github.io/LFH/posts/first-post/</link>
 				<pubDate>Sun, 20 Dec 2026 12:49:33 -0600</pubDate>
-				<guid>https://ultralogan08-jpg.github.io/LFH.github.io/posts/first-post/</guid>
+				<guid>https://lfujun.github.io/LFH/posts/first-post/</guid>
 				<description>&lt;p&gt;Well hello everyone! I&amp;rsquo;m writing this from the library at 6:16 pm. I got the idea to build this website when I found Andrej Karapathy&amp;rsquo;s blog while watching a video by Newsthink.&lt;/p&gt;&#xA;&lt;p&gt;This cite will serve as both a blog and a place for me to display any projects that I&amp;rsquo;m working on.&lt;/p&gt;&#xA;&lt;p&gt;I have a lot of exciting plans for this cite. The first thing I want to do is add a comments section. I would love to hear from viewers their opinions on my posts and hear any feedback on my projects.&lt;/p&gt;</description>
 			</item>
 	</channel>
