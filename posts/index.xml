@@ -15,10 +15,10 @@
 			<atom:link href="https://ultralogan08-jpg.github.io/LFH.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>I Guess This Is Hello World . . .</title>
-				<link>https://ultralogan08-jpg.github.io/LFH.github.io/posts/myposts/</link>
+				<link>https://ultralogan08-jpg.github.io/LFH.github.io/posts/first-post/</link>
 				<pubDate>Sun, 20 Dec 2026 12:49:33 -0600</pubDate>
-				<guid>https://ultralogan08-jpg.github.io/LFH.github.io/posts/myposts/</guid>
-				<description>&lt;p&gt;This is some content&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;public&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;main&lt;/span&gt;(String&lt;span style=&#34;color:#f92672&#34;&gt;[]&lt;/span&gt;args){&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    System.&lt;span style=&#34;color:#a6e22e&#34;&gt;out&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;println&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;This is a print statement&amp;#34;&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  }&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+				<guid>https://ultralogan08-jpg.github.io/LFH.github.io/posts/first-post/</guid>
+				<description>&lt;p&gt;Well hello everyone! I&amp;rsquo;m writing this from the library at 6:16 pm. I got the idea to build this website when I found Andrej Karapathy&amp;rsquo;s blog while watching a video by Newsthink.&lt;/p&gt;&#xA;&lt;p&gt;This cite will serve as both a blog and a place for me to display any projects that I&amp;rsquo;m working on.&lt;/p&gt;&#xA;&lt;p&gt;I have a lot of exciting plans for this cite. The first thing I want to do is add a comments section. I would love to hear from viewers their opinions on my posts and hear any feedback on my projects.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
