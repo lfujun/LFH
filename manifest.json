@@ -1,6 +1,6 @@
 {
-  "name": "I guess this is hello world ...",
-  "short_name": "I guess this is hello world ...",
+  "name": "Welcome",
+  "short_name": "Welcome",
   "start_url": "/LFH.github.io/",
   "scope": "/LFH.github.io/",
   "display": "standalone",
